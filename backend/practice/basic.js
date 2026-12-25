@@ -1,6 +1,6 @@
 
 const express = require("express");
-import sqr from './basics.js'
+import sqr from './practice/basics.js'
 
 const app = express();
 
