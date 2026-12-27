@@ -1,11 +1,10 @@
+const router = require('express').Router();
 
-// loading express module
-const express = require('express');
 
-// router functionality
+router.use('/auth', require('./auth.route'));
+router.use('/mobile_otp', require('./mobileOtp'));
 
-const router = express.Router();
-
-// import  home controller 
-
-const homeController = require('../controllers/homeController');
+router.get('/', (req, res) => {
+  res.json({ message: 'API is running successfully..!' });
+});
+module.exports = router;
